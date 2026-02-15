@@ -15,12 +15,14 @@ This project uses a weather API to fetch live weather data and displays it in a 
 - Shows latitude and longitude
 - Dynamic weather icons
 - Responsive and modern UI
+- Fast performance using Vite
 
 ---
 
 ## 🛠️ Technologies Used
 
 - React.js
+- Vite
 - JavaScript (ES6)
 - HTML5
 - CSS3
@@ -29,6 +31,7 @@ This project uses a weather API to fetch live weather data and displays it in a 
 
 ---
 
+
+
 ![Weather App Screenshot](./Screenshot%20(249).png)
 
-## 📂 Project Structure
