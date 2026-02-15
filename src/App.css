@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  font-family: "Roboto Condensed", sans-serif;
+}
+body{
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(27, 20, 75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container{
+  width: 350px;
+  padding: 20px;
+  background:linear-gradient(rgb(255, 255, 255) 40%,rgb(55, 190, 244));
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.input-container{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border: 2px solid #b1f6fa;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: white;
+}
+.cityInput{
+  flex: 1;
+  height: 30px;
+  font-size: 16px;
+  outline: none;
+  border: none;
+  padding: 5px 10px;
+}
+.search-icon{
+  cursor: pointer;
+  height: 23px;
+  width: 23px;
+  padding: 10px;
+}
+.search-icon img{
+  height: inherit;
+  width: inherit;
+  object-fit: contain;
+}
+
+.image{
+  height: 150px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.image img{
+  width: 160px;
+  height: 160px;
+}
+.temp,
+.country,
+.city{
+  margin-top: 5px;
+  font-size: 30px;
+  color: #333;
+  text-transform: uppercase;
+  text-align: center;
+}
+.temp{
+  font-weight: 500;
+}
+.city{
+  color: #ffcc00;
+  font-weight: 400;
+  font-size: 35px;
+}
+.country{
+  color: #222;
+  font-size: 20px;
+  font-weight: 500;
+
+}
+.cord{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  text-align: center;
+}
+.cord div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+.cord div span{
+  font-size: 14px;
+}
+.cord div span:nth-child(2){
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+  padding-top: 5px;
+}
+.data-container{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.element{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  color: #222;
+
+}
+.img-container{
+  text-align: center;
+}
+.element img{
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+ 
+}
+.data{
+  margin-top: 5px;
+}
+.wind-percent,
+.humidity-percent{
+  font-weight: 600;
+  font-size: 15px;
+}
+.element .text{
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.loading-message,
+.error-message,
+.city-not-found{
+  margin-top: 10px;
+  color:#222;
+  font-size: 25px;
+  font-weight: 400;
+  text-align: center;
+}
