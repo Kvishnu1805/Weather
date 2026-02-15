@@ -29,4 +29,6 @@ This project uses a weather API to fetch live weather data and displays it in a 
 
 ---
 
+![Weather App Screenshot](./Screenshot%20(249).png)
+
 ## 📂 Project Structure
